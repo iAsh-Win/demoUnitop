@@ -1,0 +1,1726 @@
+# UNITOP AQUACARE
+## Enterprise Project Intelligence & Industrial Operations Platform
+### Personalized Product Specification, Demo Scope & AI Automation Blueprint
+
+**Prepared by:** TechSentinals LLP  
+**Client:** Unitop Aquacare Limited  
+**Demo concept:** One connected platform from technical enquiry to engineering, procurement, manufacturing, quality, dispatch, commissioning and after-sales service.
+
+**Demo status:** Conceptual prototype using illustrative data. This is a proposed system design, not a description of Unitop's existing internal software or confirmed operational problems.
+
+* make this whole system working like demo frontend only.
+---
+
+# 1. PRODUCT VISION
+
+Build an integrated industrial business platform specifically designed around Unitop Aquacare's engineering-led project business.
+
+Unitop's publicly documented product portfolio includes:
+
+- UAC24 Chemical
+- Caustic Recovery Plants (CRP)
+- Wastewater Treatment Plants (WWTP)
+- Multiple Effect Evaporators (MEE)
+- Mechanical Vapor Recompression Evaporators (MVRE)
+- Crystallizers
+- Agitated Thin Film Dryers (ATFD)
+- Stripping Columns
+
+Its public resources also describe multidisciplinary engineering, three manufacturing facilities in India, supply chain management, project management, manufacturing and service capabilities.
+
+The platform must therefore go beyond a conventional CRM. It should connect technical requirements, engineered equipment, project milestones, material procurement, fabrication, quality documentation, shipment, installation and the installed equipment's service lifecycle.
+
+### Proposed product positioning
+
+**Unitop Project Intelligence**
+
+One connected operational platform that gives management visibility across customer enquiries, engineering projects, manufacturing, procurement, quality and service, with AI-assisted decisions and automated follow-through.
+
+### Core outcomes
+
+1. Faster, more structured technical enquiry qualification.
+2. Clear visibility into project status and delivery risks.
+3. Traceability between engineering documents, BOMs, purchase orders and manufacturing.
+4. Better coordination between engineering, procurement, production and quality.
+5. Controlled inspection documentation and dispatch readiness.
+6. Project-level financial and commercial visibility.
+7. A complete installed-equipment, warranty and service history.
+8. AI-assisted reporting and retrieval of engineering knowledge.
+9. Automated task assignment, reminders, escalations and approvals.
+10. Management decisions based on connected operational records.
+
+---
+
+# 2. DEMO EXPERIENCE AND DESIGN PRINCIPLES
+
+The demo must feel like a working industrial operations platform, not a collection of dashboard screenshots.
+
+## 2.1 Application shell
+
+Create a professional enterprise interface with:
+
+- A collapsible left sidebar containing all business modules.
+- A top navigation bar with global search, notifications, quick-create actions and user profile.
+- A global customer, project, equipment and document search.
+- Breadcrumb navigation and persistent project context.
+- A central workspace that changes according to the selected module.
+- Contextual side panels for activity history, assigned owners, related records and AI recommendations.
+- Responsive layouts for desktop, tablet and mobile.
+- Light and dark appearance options if time permits.
+
+## 2.2 Visual identity
+
+Use a premium industrial engineering aesthetic:
+
+- for uiux do review the current logo of the company n design fully attractive to theme with your creative uiux skills.
+- Green for verified or completed states.
+- Restrained animation, polished transitions and clear information hierarchy.
+
+Avoid excessive gradients, decorative AI graphics, oversized statistics and unnecessary motion. The UI should feel credible to engineering directors and industrial management.
+
+## 2.3 Important interaction rules
+
+Every visible control must have a meaningful behavior.
+
+- Search must return matching demo records.
+- Filters must change the displayed data.
+- Tables must support sorting, search and record opening.
+- Forms must validate input and save changes.
+- Buttons must create, update, approve or navigate to the relevant record.
+- Notifications must link to the underlying issue.
+- Status changes must update relevant dashboards and activity timelines.
+- AI recommendations must refer to actual demo records.
+- Every major workflow must have loading, empty, success and error states.
+- Destructive actions must require confirmation.
+- Approval actions must display the acting user and timestamp.
+
+Do not display controls that appear functional but do nothing.
+
+---
+
+# 3. MASTER NAVIGATION
+
+Organize the platform into these sections.
+
+## A. Command Center
+1. Executive Overview
+2. Project Control Tower
+3. AI Operations Copilot
+4. Alerts and Escalations
+
+## B. Commercial
+5. CRM and Accounts
+6. Enquiries and Technical Qualification
+7. Proposal and Quotation Management
+8. Order and Contract Management
+9. Customer Portal
+
+## C. Engineering and Execution
+10. Project Management
+11. Engineering and Document Control
+12. Procurement and Supplier Management
+13. Inventory and Material Traceability
+14. Manufacturing and Work Orders
+15. Quality and Compliance
+16. Dispatch and Logistics
+17. Installation and Commissioning
+
+## D. After-Sales
+18. Installed Base and Equipment Registry
+19. Service Desk and AMC
+20. Spare Parts Management
+21. Plant Performance and Monitoring
+
+## E. Business Intelligence
+22. Finance and Project Costing
+23. Reports and Analytics
+24. Workflow Automation Center
+25. AI Knowledge Assistant
+
+## F. Administration
+26. Users and Permissions
+27. Master Data and Configuration
+28. Audit Trail and System Settings
+
+The initial demo should include all these modules in the navigation, with the most important workflows implemented end to end. Less critical modules can initially contain complete, realistic illustrative records and a smaller set of functional workflows.
+
+---
+
+# 4. MODULE 01 — EXECUTIVE COMMAND CENTER
+
+## Purpose
+
+Give management a live view of the business without requiring manual consolidation from every department.
+
+## Dashboard widgets
+
+### Commercial performance
+- New enquiries this month.
+- Enquiries awaiting technical review.
+- Quotations submitted and awaiting decisions.
+- Order conversion rate.
+- Active order value.
+- Forecast order value.
+- Overdue follow-ups.
+
+### Project execution
+- Active projects by stage.
+- Projects on track, at risk and overdue.
+- Milestones due in the next 7, 14 and 30 days.
+- Customer approvals pending.
+- Projects blocked by procurement.
+- Engineering deliverables overdue.
+
+### Manufacturing and procurement
+- Work orders in progress.
+- Production completion versus baseline.
+- Critical material shortages.
+- Supplier delivery exceptions.
+- Quality holds.
+- Equipment awaiting inspection.
+
+### Delivery and service
+- Upcoming dispatches.
+- Dispatches awaiting release.
+- Site mobilizations.
+- Commissioning tasks outstanding.
+- Open service tickets.
+- Warranty cases and approaching warranty expiries.
+
+### Commercial health
+- Project budget versus actual cost.
+- Material commitments.
+- Pending customer billing milestones.
+- Overdue receivables, where financial data is available.
+- Project margin variance.
+
+## Unique feature: Management Exception Feed
+
+Create a prioritized feed of events that require attention.
+
+Example:
+
+**HIGH — Project UA-DEMO-026**
+
+A pump delivery is four days behind the illustrative supplier commitment. The pump is required for an assembly work order. The project schedule indicates a potential milestone impact.
+
+Recommended actions:
+1. Confirm the revised supplier commitment.
+2. Check approved alternative suppliers.
+3. Review the dependent assembly schedule.
+4. Notify the project manager if the delivery baseline changes.
+
+Every action should open the corresponding purchase order, work order or milestone record.
+
+## Required interactions
+
+- Clicking a KPI opens its filtered record list.
+- Clicking a project opens its project workspace.
+- Date filters update all relevant widgets.
+- Risk filters show only matching exceptions.
+- Users can acknowledge an alert, assign an owner and add a resolution note.
+- Resolved alerts leave the active queue but remain in history.
+
+---
+
+# 5. MODULE 02 — INDUSTRIAL CRM AND ACCOUNT INTELLIGENCE
+
+## Purpose
+
+Manage Unitop's industrial customers, consultants, EPC relationships, prospects and repeat business.
+
+## Customer master
+
+Store:
+
+- Customer company name.
+- Industry and application.
+- Headquarters and registered address.
+- Plant locations.
+- Country, region and commercial territory.
+- GST/tax identification where relevant.
+- Website and company profile.
+- Customer type: end user, consultant, EPC, OEM or other.
+- Account owner.
+- Multiple contacts and their responsibilities.
+- Communication preferences.
+- Existing projects and installed equipment.
+- Commercial history and outstanding actions.
+
+## Lead management
+
+Lead sources:
+
+- Website enquiry.
+- Direct sales.
+- Existing customer.
+- Consultant recommendation.
+- EPC relationship.
+- Exhibition or industry event.
+- Tender.
+- Referral.
+- Other approved sources.
+
+Features:
+
+- Lead capture and duplicate detection.
+- Product and application interest.
+- Estimated opportunity value.
+- Expected decision date.
+- Qualification status.
+- Technical requirements summary.
+- Assigned sales owner.
+- Next follow-up and due date.
+- Interaction history.
+- Lost-deal reason.
+- Conversion into a qualified opportunity.
+
+## Account intelligence
+
+Each customer should have a unified timeline containing:
+
+- Enquiries.
+- Technical clarifications.
+- Quotations and revisions.
+- Purchase orders.
+- Project milestones.
+- Document submissions.
+- Dispatches.
+- Service cases.
+- Warranty details.
+- Meetings and important decisions.
+
+## AI feature: Account Brief Generator
+
+Before a sales meeting, generate a concise brief from authorized records:
+
+- Customer and industry overview.
+- Previous Unitop projects in the demo database.
+- Current open enquiries.
+- Submitted proposals.
+- Pending customer decisions.
+- Unresolved service matters.
+- Suggested meeting agenda.
+
+The assistant must distinguish known information from assumptions.
+
+## Automation rules
+
+- Every new lead receives an owner according to configurable assignment rules.
+- Every qualified lead gets a next-action task.
+- Unanswered leads escalate after the configured SLA.
+- Duplicate accounts are flagged for review.
+- Lost opportunities require a reason.
+- A won opportunity creates an order handover checklist.
+
+---
+
+# 6. MODULE 03 — UNITOP TECHNICAL ENQUIRY INTELLIGENCE
+
+## Purpose
+
+Build a product-aware enquiry system based on Unitop's published CRP, ETP and ZLD enquiry forms.
+
+This should be one of the most impressive parts of the demo because it directly reflects the company's engineering-led sales process.
+
+## 6.1 Common enquiry fields
+
+- Enquiry ID.
+- Customer and plant.
+- Contact person and designation.
+- Email and telephone.
+- Country and site location.
+- Industry and application.
+- Product or solution category.
+- Required treatment or recovery outcome.
+- Daily operating capacity.
+- Existing process description.
+- Required completion timeline.
+- Attachments and laboratory reports.
+- Sales owner.
+- Technical owner.
+- Enquiry priority.
+- Qualification status.
+
+## 6.2 CRP-specific technical intake
+
+Include fields aligned with Unitop's public CRP form:
+
+- Wash liquor strength.
+- Concentrated liquor strength.
+- Material of construction.
+- Number of shifts per day.
+- Wash liquor generation in kL/day.
+- Required solid caustic capacity in tonnes/day.
+- Cloth width.
+- Merceriser speed.
+- Cloth density.
+- Fabric processed per day.
+- Operating hours.
+- Expeller ratio.
+- Fabric category.
+- Mercerizing process type.
+- Merceriser manufacturer and type.
+- Weak lye filtration requirement.
+- Concentrated lye purification requirement.
+- Advanced instrumentation and data acquisition requirement.
+- Available steam pressure.
+- Cooling water flow and temperature.
+- Hot water requirement and temperature.
+- Cost of neutralizing acid.
+- Water test report and additional documents.
+
+Support appropriate units, configurable mandatory fields and technical review.
+
+## 6.3 ETP-specific technical intake
+
+Include:
+
+- Inlet flow in m³/day.
+- pH.
+- Oil and grease.
+- TSS.
+- BOD.
+- COD.
+- TDS.
+- Colour.
+- Temperature.
+- Sampling date and sample identification.
+- Laboratory report.
+- Desired treatment outcome.
+- Site constraints.
+- Existing treatment process.
+
+## 6.4 ZLD and evaporation enquiry
+
+Include:
+
+- Feed type.
+- Feed TDS.
+- Feed TSS.
+- Total feed hardness.
+- Feed pH.
+- BOD and COD.
+- Sodium, calcium, sulphates, chlorides, bicarbonates and silica.
+- Low-boiling solvent information.
+- Available feed flow and operating profile.
+- Existing RO or treatment process.
+- Required recovery or concentration objective.
+- Water analysis report.
+- Additional technical attachments.
+
+Make the enquiry engine configurable for MEE, MVRE, ATFD and stripping-column requirements. A product selection should change the questions and supporting document requirements.
+
+## 6.5 Technical data quality
+
+For each field, record:
+
+- Value.
+- Unit.
+- Source.
+- Date received.
+- Whether it is measured, customer-estimated or an engineering assumption.
+- Reviewer and verification status.
+- Notes and revision history.
+
+## AI feature: Technical Intake Copilot
+
+The assistant should:
+
+1. Read an uploaded laboratory report.
+2. Extract identifiable parameter names, values, units and dates.
+3. Show extracted values beside the source document.
+4. Flag fields that could not be confidently extracted.
+5. Identify missing mandatory information.
+6. Detect potential unit inconsistencies.
+7. Draft a technical clarification request.
+8. Produce a structured internal summary.
+9. Recommend the appropriate engineering review queue based on configurable rules.
+
+Never silently change units or infer missing chemistry data. Show confidence and require human verification.
+
+## Example demo result
+
+**Technical completeness: 82% — illustrative score**
+
+- Laboratory report uploaded.
+- Flow rate available.
+- COD and TDS extracted.
+- Two required parameters require confirmation.
+- Technical review pending.
+- Draft clarification available.
+
+This score must be calculated from a defined checklist, not fabricated by the AI.
+
+## Automation rules
+
+- A new enquiry creates a CRM lead.
+- Product selection determines the technical intake form.
+- Incomplete submissions enter a clarification queue.
+- A complete submission triggers technical review.
+- Approved feasibility creates a proposal task.
+- Customer data changes create a new version and notify relevant reviewers.
+
+---
+
+# 7. MODULE 04 — TECHNICAL FEASIBILITY AND ENGINEERING REVIEW
+
+## Purpose
+
+Connect customer requirements to a controlled engineering assessment.
+
+## Features
+
+- Technical review queue.
+- Assignment by product and discipline.
+- Process data validation.
+- Technical assumptions register.
+- Clarification log.
+- Engineering feasibility status.
+- Required attachments checklist.
+- Preliminary equipment scope.
+- Utilities and site requirements.
+- Risk and constraint register.
+- Reviewer comments.
+- Approval history.
+- Feasibility report export.
+
+## AI feature: Feasibility Review Assistant
+
+The assistant can summarize:
+
+- Available process data.
+- Missing technical inputs.
+- Conflicting values.
+- Customer constraints.
+- Relevant approved documents.
+- Questions requiring engineering judgment.
+
+It may retrieve comparable historical projects if those records are available and authorized.
+
+It must not declare the process technically feasible, calculate an unvalidated plant design or approve equipment selection independently.
+
+## Workflow
+
+New enquiry → data completeness check → engineering assignment → clarification if required → technical assessment → authorized feasibility decision → proposal preparation.
+
+---
+
+# 8. MODULE 05 — PROPOSAL, QUOTATION AND CONTRACT MANAGEMENT
+
+## Features
+
+- Proposal creation from a qualified enquiry.
+- Technical and commercial proposal sections.
+- Equipment scope and optional items.
+- Exclusions and customer responsibilities.
+- Engineering and manufacturing cost components.
+- Bought-out equipment and subcontracting costs.
+- Installation, commissioning and freight.
+- Taxes and currency.
+- Payment milestones.
+- Delivery commitments.
+- Warranty terms.
+- Quotation validity.
+- Version comparison.
+- Internal review and approval.
+- Customer submission record.
+- Negotiation history.
+- Purchase order attachment.
+- Contract obligations register.
+
+## AI feature: Proposal Drafting Copilot
+
+Use approved product templates, verified enquiry data and authorized commercial assumptions to create a first draft.
+
+The AI should:
+
+- Populate known customer and project details.
+- Summarize technical requirements.
+- List open assumptions.
+- Highlight missing commercial inputs.
+- Suggest relevant approved scope sections.
+- Compare a new revision with the previous version.
+
+All commercial figures and technical commitments require authorized review.
+
+## AI feature: Purchase Order Comparison
+
+Extract and compare customer purchase order clauses against the submitted offer.
+
+Flag:
+
+- Changed payment terms.
+- Delivery-date differences.
+- Warranty changes.
+- Scope additions.
+- Penalties or liquidated damages.
+- Tax or currency differences.
+- Missing referenced documents.
+
+Produce a clause-by-clause comparison for human approval.
+
+## Automation
+
+- Quotation nearing expiry triggers a reminder.
+- Revised offers retain previous versions.
+- Approval thresholds route quotations to the appropriate authority.
+- Won quotations create an order handover.
+- Purchase order differences create commercial review tasks.
+
+---
+
+# 9. MODULE 06 — PROJECT CONTROL TOWER
+
+## Purpose
+
+Provide one operational workspace for every engineered project.
+
+## Project master
+
+- Project ID.
+- Customer and plant.
+- Project type and product scope.
+- Order value.
+- Project manager.
+- Engineering lead.
+- Procurement lead.
+- Production lead.
+- Quality lead.
+- Site lead.
+- Contract dates.
+- Planned dispatch and commissioning dates.
+- Approved budget.
+- Current status.
+- Risk classification.
+
+## Project workspace tabs
+
+1. Overview.
+2. Milestones.
+3. Engineering.
+4. Documents.
+5. Procurement.
+6. Material readiness.
+7. Manufacturing.
+8. Quality.
+9. Dispatch.
+10. Installation.
+11. Finance.
+12. Risks and issues.
+13. Activity timeline.
+
+## Features
+
+- Gantt chart.
+- Milestone dependencies.
+- Baseline versus current schedule.
+- Planned versus actual progress.
+- Work packages.
+- Task owners and due dates.
+- Customer approval tracking.
+- Change requests.
+- Scope variation log.
+- Project risk register.
+- Weekly progress reports.
+- Meeting actions.
+- Decision log.
+- Project closure checklist.
+
+## Unique feature: Dependency Impact Engine
+
+The system should connect:
+
+Drawing approval → BOM release → purchase requisition → purchase order → material receipt → work order → inspection → dispatch.
+
+If one dependency changes, identify downstream tasks that may be affected.
+
+Example:
+
+A customer drawing revision is awaiting approval. Two fabrication operations depend on that drawing. The system marks those tasks as blocked, identifies their owners and flags the milestone exposure.
+
+The demo should use an actual dependency graph or configured task relationships, not an AI-generated guess.
+
+## AI feature: Project Risk Copilot
+
+The assistant summarizes risks from actual records and explains:
+
+- What is delayed.
+- Why it is delayed.
+- Which milestones depend on it.
+- Which department owns the next action.
+- What evidence supports the warning.
+- Which actions could reduce the risk.
+
+## Automation
+
+- Overdue milestones notify owners.
+- Critical delays escalate to the project manager.
+- Scope changes require impact assessment.
+- Project status reports compile from saved records.
+- Closure requires mandatory deliverables to be completed.
+
+---
+
+# 10. MODULE 07 — ENGINEERING DOCUMENT CONTROL
+
+## Features
+
+- Central document register.
+- Drawings, P&IDs, datasheets, calculations and specifications.
+- Document numbering.
+- Equipment tag linkage.
+- Revision history.
+- Internal review.
+- Customer submission and approval.
+- Document transmittals.
+- Comments and markups.
+- Superseded revision indicators.
+- Approved-for-manufacture status where applicable.
+- As-built document management.
+- Controlled access.
+- Final project dossier.
+
+## AI feature: Engineering Document Copilot
+
+Employees can ask questions such as:
+
+- What is the latest approved revision of this drawing?
+- Which documents are pending customer approval?
+- What changed between revisions B and C?
+- Which certificates are required for this equipment?
+- Summarize the approved specification for this equipment tag.
+
+Every answer should identify the source document, revision and relevant section.
+
+## Automation
+
+- A new revision notifies relevant stakeholders.
+- Superseded revisions are clearly marked.
+- Approval reminders follow configured SLAs.
+- Manufacturing cannot proceed where the workflow requires an approved drawing and none is available.
+- Final dossier checks identify missing mandatory documents.
+
+---
+
+# 11. MODULE 08 — PROCUREMENT AND SUPPLIER INTELLIGENCE
+
+## Purpose
+
+Connect material requirements and supplier commitments directly to project delivery.
+
+## Supplier master
+
+- Supplier ID.
+- Company and contact details.
+- Supplier category.
+- GST/PAN or relevant tax details.
+- Locations and manufacturing capabilities.
+- Approved categories.
+- Quality certifications.
+- Registration documents.
+- Banking details with restricted access.
+- Qualification status.
+- Performance history.
+- Rejection and delay history.
+
+## Supplier registration portal
+
+Reflect the company's existing public vendor registration process while supporting additional internal approval fields.
+
+Features:
+
+- Vendor registration form.
+- Document upload.
+- Duplicate checks.
+- Internal verification.
+- Supplier category assignment.
+- Approval and rejection workflow.
+- Missing-document notifications.
+- Qualification history.
+
+## Procurement workflow
+
+Project BOM → purchase requisition → approval → RFQ → supplier quotations → technical comparison → commercial comparison → purchase order → acknowledgement → delivery tracking → receipt and inspection.
+
+## Features
+
+- Project-linked purchase requisitions.
+- RFQ creation and distribution.
+- Supplier quotation comparison.
+- Approved vendor list.
+- Purchase approval matrix.
+- Purchase order revisions.
+- Promised delivery date.
+- Partial delivery.
+- Open quantity.
+- Incoming material status.
+- Supplier follow-up.
+- Long-lead item monitoring.
+- Supplier performance scorecards.
+
+## AI feature: Procurement Copilot
+
+Read supplier quotation documents and extract:
+
+- Item description.
+- Specification.
+- Quantity.
+- Unit price.
+- Taxes.
+- Delivery commitment.
+- Payment terms.
+- Warranty.
+- Exceptions.
+
+Normalize the quotations for comparison, but flag differences that prevent a like-for-like comparison.
+
+## Unique feature: Material Shortage Radar
+
+For each active project, show:
+
+- Required material.
+- Total BOM quantity.
+- Available stock.
+- Reserved quantity.
+- Open purchase quantity.
+- Expected receipt date.
+- Required-by date.
+- Supplier.
+- Affected work orders.
+- Potential milestone impact.
+
+## Automation
+
+- Generate draft requisitions from approved BOM demand.
+- Notify buyers when required material is not covered by stock or open orders.
+- Escalate overdue supplier commitments.
+- Alert project managers when critical deliveries change.
+- Require authorized approval for supplier substitution.
+
+---
+
+# 12. MODULE 09 — INVENTORY AND MATERIAL TRACEABILITY
+
+## Features
+
+- Multiple warehouse and factory locations.
+- Raw materials.
+- Bought-out components.
+- Fabricated assemblies.
+- Consumables.
+- Finished equipment.
+- Material receipt and inspection status.
+- Stock reservation against projects.
+- Issue and return against work orders.
+- Warehouse transfers.
+- Batch, lot and heat number tracking where required.
+- Material test certificates.
+- Rejected and quarantined stock.
+- Barcode or QR identification.
+- Stock counts and reconciliation.
+- Minimum stock thresholds.
+- Project-wise material availability.
+
+## Unique feature: Equipment Genealogy
+
+Open a finished equipment record and trace backward:
+
+Finished equipment → assembly → work order → material issue → material batch/heat number → receipt → supplier → inspection certificate.
+
+This is especially valuable for a demonstration involving engineered industrial equipment.
+
+## Automation
+
+- Stock reservation after authorized demand approval.
+- Low-stock notifications.
+- Inspection holds prevent unapproved stock from being issued.
+- Material shortages update the project readiness view.
+- Transfers and stock adjustments retain an audit trail.
+
+---
+
+# 13. MODULE 10 — MANUFACTURING AND FABRICATION EXECUTION
+
+## Purpose
+
+Reflect Unitop's publicly described fabrication and manufacturing capabilities without assuming its actual internal production routing.
+
+## Features
+
+- Factory and work-center master.
+- Machine and process categories.
+- Production planning.
+- Manufacturing order creation.
+- Equipment BOM.
+- Work-order routing.
+- Job cards.
+- Shift-wise reporting.
+- Labour-hour capture.
+- Material consumption.
+- Work in progress.
+- Machine availability.
+- Fabrication status.
+- Assembly progress.
+- Rework and scrap.
+- Outsourced processes.
+- Planned versus actual completion.
+- Work-order closure.
+
+## Configurable operation types
+
+Use only the operations applicable to the selected equipment and configured manufacturing route.
+
+Examples include:
+
+- Plate cutting.
+- Plate rolling.
+- Machining.
+- Drilling.
+- Welding.
+- Tube expansion.
+- Assembly.
+- Surface preparation.
+- Inspection.
+- Testing.
+
+These categories are consistent with manufacturing activities described on Unitop's public resources page.
+
+## Manufacturing board
+
+Display each work order with:
+
+- Work order ID.
+- Equipment or assembly.
+- Project.
+- Factory.
+- Current operation.
+- Material readiness.
+- Drawing approval.
+- Planned completion.
+- Actual completion.
+- Inspection status.
+- Blocker and responsible owner.
+
+## AI feature: Production Bottleneck Assistant
+
+Analyze configured work-order status, available material and planned dates to identify likely bottlenecks.
+
+Example:
+
+Three work orders are waiting for the same material category. One supplier delivery is delayed, and two downstream milestones are exposed.
+
+The assistant explains the relationship and proposes actions for review.
+
+## Automation
+
+- Work orders are released only when required preconditions are met.
+- Missing material creates a blocker.
+- Overdue operations trigger alerts.
+- Inspection failure routes work to a hold or rework process.
+- Completed operations update project progress.
+
+---
+
+# 14. MODULE 11 — QUALITY, INSPECTION AND COMPLIANCE
+
+## Features
+
+- Quality plan by project and equipment type.
+- Incoming material inspection.
+- In-process inspection.
+- Final inspection.
+- Inspection and test plans.
+- Inspection requests.
+- Hold points and witness points.
+- Dimensional inspection.
+- Welding and NDT records where applicable.
+- Pressure or hydrostatic testing where specified.
+- Calibration records.
+- Material test certificates.
+- Non-conformance reports.
+- Root cause and corrective action.
+- Reinspection.
+- Final release approval.
+- Customer inspection documentation.
+- Compliance matrix.
+- Quality dossier.
+
+## AI feature: Quality Dossier Auditor
+
+Compare the required document checklist against uploaded and approved evidence.
+
+Identify:
+
+- Missing material certificates.
+- Incomplete inspection reports.
+- Missing signatures.
+- Unverified revisions.
+- Open non-conformances.
+- Missing test results.
+- Incomplete release documentation.
+
+AI flags issues; the authorized quality team determines whether requirements have been satisfied.
+
+## Automation
+
+- Failed inspections place the affected item on hold.
+- NCRs receive owners and due dates.
+- Overdue corrective actions escalate.
+- Dispatch readiness requires mandatory quality release.
+- Final dossier status is calculated from actual checklist items.
+
+---
+
+# 15. MODULE 12 — DISPATCH AND LOGISTICS
+
+## Features
+
+- Dispatch planning by project.
+- Equipment packing list.
+- Package and equipment identification.
+- Shipment weight and dimensions.
+- Transporter and vehicle details.
+- Freight and logistics costs.
+- Dispatch release checklist.
+- Inspection release reference.
+- Packing photographs.
+- Shipping documents.
+- Commercial invoice and packing list where applicable.
+- Export document checklist.
+- Dispatch date.
+- Tracking details.
+- Proof of delivery.
+- Customer receipt acknowledgement.
+- Damage or shortage report.
+
+## Automation
+
+The system must prevent dispatch from being marked released when required inspection, documentation or authorization is missing.
+
+Once dispatch is confirmed:
+
+- Update the project milestone.
+- Notify the project manager.
+- Notify the customer according to the configured workflow.
+- Update the equipment delivery record.
+- Prepare the installation planning task if required.
+
+---
+
+# 16. MODULE 13 — INSTALLATION AND COMMISSIONING
+
+## Features
+
+- Site readiness assessment.
+- Customer-side utility checklist.
+- Civil and foundation readiness where relevant.
+- Site mobilization planning.
+- Engineer and technician assignment.
+- Installation work packages.
+- Equipment installation status.
+- Daily progress report.
+- Photographs and attachments.
+- Punch list.
+- Pre-commissioning checklist.
+- Commissioning checklist.
+- Test results.
+- Customer training.
+- Performance test documentation.
+- Open issues.
+- Acceptance and sign-off.
+- Final handover dossier.
+
+## AI feature: Site Report Assistant
+
+Convert structured notes or a voice transcript into a draft daily site report containing:
+
+- Work completed.
+- Manpower.
+- Equipment installed.
+- Tests performed.
+- Delays and blockers.
+- Customer dependencies.
+- Safety or quality observations.
+- Next-day plan.
+
+A site engineer reviews the report before submission.
+
+## Automation
+
+- Site mobilization tasks are generated from approved schedules.
+- Overdue customer dependencies are escalated.
+- Open punch-list items remain visible until authorized closure.
+- Commissioning completion triggers the equipment handover workflow.
+
+---
+
+# 17. MODULE 14 — INSTALLED BASE AND EQUIPMENT REGISTRY
+
+## Purpose
+
+Maintain a long-term record of every equipment item delivered to a customer.
+
+## Equipment record
+
+- Equipment ID.
+- Equipment tag.
+- Serial number.
+- Product category.
+- Model and configuration.
+- Customer and site.
+- Parent project.
+- Manufacturing date.
+- Dispatch date.
+- Commissioning date.
+- Warranty start and end.
+- Major components.
+- Approved technical documents.
+- Maintenance requirements.
+- Service history.
+- Spare parts.
+- Operating data sources where available.
+
+## Features
+
+- Customer plant hierarchy.
+- Plant → system → equipment → component relationships.
+- QR code for equipment lookup.
+- Warranty status.
+- Maintenance history.
+- Service ticket history.
+- Equipment manuals.
+- Parts and consumables.
+- Replacement and modernization history.
+
+## Unique feature: Equipment Passport
+
+Every equipment item receives a unified digital passport containing its manufacturing history, approved documents, installation record, warranty, service visits and replacement components.
+
+---
+
+# 18. MODULE 15 — SERVICE DESK, AMC AND SPARE PARTS
+
+## Service desk features
+
+- Customer service portal.
+- Service ticket ID.
+- Equipment and site selection.
+- Issue description and photographs.
+- Severity and operational impact.
+- Warranty or chargeable classification.
+- Response SLA.
+- Technician assignment.
+- Remote troubleshooting.
+- Site visit scheduling.
+- Parts requirements.
+- Service report.
+- Root cause analysis.
+- Resolution and customer sign-off.
+- Customer feedback.
+
+## AMC management
+
+- Contract start and end.
+- Covered equipment.
+- Included visits.
+- Exclusions.
+- Preventive maintenance schedule.
+- Visit completion.
+- Renewal reminders.
+- Contract utilization.
+- Renewal proposal.
+
+## Spare parts management
+
+- Part master and compatible equipment.
+- Part numbers and specifications.
+- Stock availability.
+- Reorder threshold.
+- Required quantity.
+- Warranty replacement.
+- Customer quotation.
+- Dispatch tracking.
+- Usage history.
+
+## AI feature: Service Knowledge Copilot
+
+Use authorized service reports, equipment manuals and maintenance documents to retrieve relevant troubleshooting procedures.
+
+The assistant should show:
+
+- Equipment identity.
+- Reported symptoms.
+- Relevant approved procedures.
+- Similar historical service cases.
+- Safety precautions in the source documentation.
+- Suggested escalation path.
+
+It must not issue unsafe operational instructions or autonomously change plant settings.
+
+## Automation
+
+- New service tickets receive an owner and SLA.
+- High-severity tickets escalate.
+- Warranty is checked against the equipment record.
+- Maintenance reminders are generated from approved schedules.
+- Repeat breakdowns create a root-cause review task.
+- AMC renewals trigger advance notifications.
+
+---
+
+# 19. MODULE 16 — PLANT PERFORMANCE AND MONITORING
+
+## Purpose
+
+Provide a foundation for customer-authorized operational monitoring where data integrations are available.
+
+Unitop's public resources discuss monitoring, plant analysis, troubleshooting and operational reporting. This proposed module should be designed to accommodate such workflows without claiming access to actual customer plant telemetry.
+
+## Features
+
+- Customer plant hierarchy.
+- Equipment and instrument register.
+- Integration status.
+- Time-series readings.
+- Operating limits.
+- Alarm history.
+- Alarm acknowledgement.
+- Trend charts.
+- Operating hours.
+- Downtime log.
+- Maintenance correlation.
+- Energy and water KPIs where measured.
+- Shift or daily operating reports.
+- Data quality and sensor health.
+
+## AI feature: Operational Anomaly Assistant
+
+Identify deviations from configured limits or an established baseline.
+
+Examples:
+
+- A temperature reading repeatedly exceeds its configured range.
+- A pump shows abnormal downtime compared with its historical pattern.
+- Energy consumption per unit of output has increased.
+- A critical sensor has stopped reporting.
+
+The system should identify the evidence, suggest an investigation and link relevant service records.
+
+Predictive maintenance claims require reliable historical data and validation. The initial demo should use synthetic telemetry and explicitly label it as simulated.
+
+## Safety controls
+
+- Read-only monitoring by default.
+- No automatic control of PLCs or plant equipment.
+- Customer authorization for integrations.
+- Configurable access permissions.
+- Audit trail for alarm acknowledgement and any authorized changes.
+
+---
+
+# 20. MODULE 17 — FINANCE AND PROJECT PROFITABILITY
+
+## Features
+
+- Approved project budget.
+- Budget revisions.
+- Estimated material cost.
+- Purchase commitments.
+- Actual material consumption.
+- Fabrication and labour cost.
+- Subcontracting.
+- Freight and logistics.
+- Site and commissioning expenses.
+- Customer billing milestones.
+- Advance payments and retention.
+- Receivables and due dates.
+- Cost variance.
+- Project contribution.
+- Margin trend.
+- Currency exposure where applicable.
+
+## AI feature: Project Margin Early Warning
+
+Explain why a project's estimated margin is changing based on recorded cost and scope data.
+
+Possible contributors:
+
+- Material prices above budget.
+- Unplanned rework.
+- Supplier substitution.
+- Increased site visits.
+- Scope changes.
+- Freight variation.
+- Delayed milestones affecting billing.
+
+Show the source transactions and assumptions behind each warning.
+
+## Integration principle
+
+If Unitop already uses an accounting or ERP system, the production implementation should define which system owns invoices, payments, inventory and accounting entries. Do not create competing financial records without an explicit integration design.
+
+---
+
+# 21. MODULE 18 — CUSTOMER AND SUPPLIER PORTALS
+
+## Customer portal
+
+Customers should be able to:
+
+- View authorized project milestones.
+- See pending actions assigned to them.
+- Submit technical clarifications.
+- Review approved document submissions.
+- Download authorized documents.
+- View dispatch status.
+- Track installation and commissioning.
+- Raise service tickets.
+- View equipment warranty and service history.
+- Submit feedback.
+
+## Supplier portal
+
+Suppliers should be able to:
+
+- Register their company.
+- Submit qualification documents.
+- Receive RFQs.
+- Upload quotations.
+- Acknowledge purchase orders.
+- Confirm delivery dates.
+- Report delivery changes.
+- Upload certificates.
+- View document rejection reasons.
+- Track outstanding actions.
+
+## Security requirements
+
+Each customer or supplier must see only its authorized records. Internal cost sheets, competing quotations, other customers' data and confidential engineering information must not be exposed.
+
+---
+
+# 22. MODULE 19 — AI OPERATIONS COPILOT
+
+## Purpose
+
+Give authorized employees a natural-language interface across the system.
+
+## Suggested questions
+
+- Which projects have milestones at risk this month?
+- Which delayed supplier deliveries affect manufacturing?
+- Which drawings are awaiting customer approval?
+- Which active projects have incomplete quality dossiers?
+- Which equipment is approaching warranty expiry?
+- What are the open service cases for this customer?
+- Summarize this week's manufacturing progress.
+- Prepare a project review for management.
+- What information is still missing from this CRP enquiry?
+- Compare the current supplier offer with the approved specification.
+- Which projects have a cost variance above the configured threshold?
+
+## Required response structure
+
+Every operational answer should contain:
+
+1. Direct answer.
+2. Supporting records.
+3. Relevant dates and statuses.
+4. Explanation of any assumptions.
+5. Suggested next actions.
+6. Links to the underlying records.
+
+## AI architecture
+
+The assistant should use controlled retrieval and approved application actions.
+
+It must not have unrestricted database access or rely on invented values.
+
+Possible actions include:
+
+- Draft an email.
+- Create a task.
+- Prepare a project report.
+- Summarize a document.
+- Create a proposed follow-up.
+- Flag an exception.
+
+Actions that change commercial terms, engineering approvals, purchasing commitments, quality releases or plant operations must require appropriate authorization.
+
+---
+
+# 23. MODULE 20 — WORKFLOW AUTOMATION CENTER
+
+Create a dedicated interface where authorized administrators can view and configure business rules.
+
+## Automation categories
+
+### Sales
+- Lead assignment.
+- Follow-up reminders.
+- Enquiry SLA escalation.
+- Quotation expiry.
+- Proposal approval.
+
+### Engineering
+- Technical completeness.
+- Clarification assignment.
+- Drawing approval reminders.
+- Revision notifications.
+- Feasibility review.
+
+### Procurement
+- Material shortage alerts.
+- RFQ deadlines.
+- Purchase approval.
+- Supplier delivery reminders.
+- Critical item escalation.
+
+### Manufacturing
+- Work-order release checks.
+- Material readiness.
+- Overdue operation alerts.
+- Rework routing.
+- Production progress updates.
+
+### Quality
+- Inspection scheduling.
+- NCR assignment.
+- Corrective action reminders.
+- Release checklist.
+- Dossier completeness.
+
+### Delivery and service
+- Dispatch release.
+- Site readiness.
+- Commissioning tasks.
+- Warranty reminders.
+- Service SLAs.
+- AMC renewal notifications.
+
+## Automation rule structure
+
+Each rule should define:
+
+- Trigger.
+- Conditions.
+- Action.
+- Responsible owner.
+- Notification channel.
+- Escalation interval.
+- Approval requirement.
+- Failure handling.
+- Execution log.
+
+Example:
+
+**Trigger:** Critical purchase order becomes overdue.
+
+**Conditions:** Item is required by an active project and no accepted substitute is available.
+
+**Actions:** Create a procurement exception, notify the buyer, alert the project manager and update the project risk feed.
+
+**Escalation:** Escalate according to the configured delay threshold.
+
+**Audit:** Record when the rule ran, which records were affected and whether it succeeded.
+
+---
+
+# 24. MODULE 21 — REPORTING AND ANALYTICS
+
+## Commercial reports
+- Enquiry conversion.
+- Proposal win/loss.
+- Pipeline forecast.
+- Sales by product and industry.
+- Follow-up performance.
+
+## Project reports
+- Schedule variance.
+- Milestone adherence.
+- Open risks.
+- Customer approval delays.
+- Change request impact.
+
+## Procurement reports
+- Supplier on-time delivery.
+- Purchase cost variance.
+- Open purchase orders.
+- Critical shortages.
+- Supplier rejection history.
+
+## Manufacturing reports
+- Work-order progress.
+- Work-in-progress ageing.
+- Planned versus actual production.
+- Rework and scrap.
+- Capacity utilization where data is available.
+
+## Quality reports
+- Inspection pass/fail.
+- Open NCRs.
+- Corrective action ageing.
+- Dossier completeness.
+- Release readiness.
+
+## Service reports
+- Open cases.
+- Response and resolution times.
+- Repeat breakdowns.
+- Warranty costs.
+- AMC renewal pipeline.
+
+## Executive reporting
+
+Support date filters, product filters, factory filters, customer filters and exportable reports. Every aggregate should drill down into its supporting records.
+
+---
+
+# 25. MODULE 22 — USERS, PERMISSIONS AND AUDIT
+
+## User roles
+
+- Executive management.
+- Sales.
+- Process engineering.
+- Design engineering.
+- Project management.
+- Procurement.
+- Stores.
+- Manufacturing.
+- Quality.
+- Dispatch and logistics.
+- Site and commissioning.
+- Service.
+- Finance.
+- Customer.
+- Supplier.
+- System administrator.
+
+## Controls
+
+- Role-based access.
+- Project-level permissions.
+- Customer and supplier data isolation.
+- Approval authority limits.
+- Protected commercial records.
+- Restricted banking information.
+- Document access controls.
+- Audit logs.
+- Session management.
+- Secure authentication.
+- Data backup and restoration procedures.
+
+Audit events should include user, action, timestamp, affected record and relevant before/after values where appropriate.
+
+---
+
+# 26. CROSS-MODULE AUTOMATION MAP
+
+The platform should demonstrate these connected workflows.
+
+## Workflow A — Enquiry to quotation
+
+Website or sales enquiry → CRM record → product-specific technical form → document extraction → missing-data check → engineering review → feasibility decision → quotation draft → authorized approval → customer submission.
+
+## Workflow B — Order to manufacturing
+
+Approved offer → purchase order review → project creation → milestone plan → engineering deliverables → approved BOM → material demand → purchase orders → receipt and inspection → manufacturing work orders.
+
+## Workflow C — Manufacturing to dispatch
+
+Work order → material issue → fabrication operations → assembly → inspections → test records → quality release → packing checklist → dispatch authorization → customer delivery record.
+
+## Workflow D — Commissioning to service
+
+Dispatch confirmation → site readiness → installation → commissioning records → customer acceptance → equipment passport → warranty activation → preventive maintenance → service ticket → service history.
+
+## Workflow E — Risk to resolution
+
+A configured trigger identifies a delay or missing requirement → affected records are linked → responsible owner is assigned → notification is sent → corrective action is tracked → management view is updated → resolution is recorded.
+
+All workflows must use shared record IDs, real saved statuses and defined business rules.
+
+---
+
+# 27. DEMO DATA AND SAMPLE SCENARIO
+
+Create a consistent, clearly labelled synthetic dataset.
+
+Use fictional customers, contacts, quotations, vendors, purchase orders, projects and equipment. Do not present these as Unitop's actual clients or live projects.
+
+## Sample project
+
+**Project ID:** UA-DEMO-026  
+**Customer:** Aster Specialty Chemicals  
+**Project type:** ZLD / evaporation solution  
+**Illustrative project value:** ₹2.40 crore  
+**Planned progress:** 65%  
+**Actual progress:** 52%  
+**Current status:** At risk
+
+## Sample exceptions
+
+1. A critical pump delivery is four days late.
+2. One customer drawing revision is awaiting approval.
+3. One material certificate is awaiting verification.
+4. A fabrication operation depends on the pending drawing.
+5. The planned dispatch date needs review.
+
+The exact relationships must be encoded in the demo data so the system can trace the consequences of each exception.
+
+## Sample supporting records
+
+- One customer account.
+- One technical enquiry with a laboratory report.
+- One feasibility assessment.
+- Two proposal revisions.
+- One accepted order.
+- One project schedule with linked milestones.
+- One engineering document register.
+- One equipment BOM.
+- Three supplier records.
+- Two supplier quotations.
+- One purchase order with an overdue item.
+- One inventory receipt.
+- Three manufacturing work orders.
+- One inspection record.
+- One pending certificate.
+- One dispatch checklist.
+- One commissioning plan.
+- One equipment passport.
+- One service history.
+- One AI-generated risk summary.
+
+## Demo consistency requirements
+
+Changing the pump delivery date must update the purchase order, material readiness, affected work order, project risk feed and management dashboard.
+
+Approving the drawing must remove its approval blocker and allow the dependent operation to proceed if all other preconditions are satisfied.
+
+Verifying the certificate must update the relevant quality checklist.
+
+These interactions will demonstrate the value of an integrated system much more effectively than disconnected mock dashboards.
+
+---
+
+# 28. RECOMMENDED DEMO NAVIGATION ORDER
+
+Build and test the following presentation sequence.
+
+1. **Executive Overview:** show portfolio health and priority exceptions.
+2. **Technical Enquiry:** upload a sample report and show extracted fields.
+3. **Technical Review:** show missing information and a clarification draft.
+4. **Proposal:** generate a draft using approved demo data.
+5. **Project Control Tower:** open the project and its milestone dependencies.
+6. **Procurement:** inspect the delayed pump purchase order.
+7. **Manufacturing:** show the blocked work order and related operation.
+8. **Quality:** show the outstanding certificate.
+9. **AI Operations Copilot:** ask why the project is at risk.
+10. **Action Workflow:** assign a follow-up and change the supplier commitment.
+11. **Dispatch:** show how release requirements affect readiness.
+12. **Installed Base:** open the equipment passport and service history.
+
+The demonstration should last approximately 10–15 minutes, with additional modules available for deeper discussion.
+
+---
+
+# 29. IMPLEMENTATION AND DATA ARCHITECTURE
+
+## Recommended architectural principles
+
+- One authoritative record for each customer, project, document and equipment item.
+- Shared IDs across all connected modules.
+- Relational data for business records.
+- Controlled document storage with metadata.
+- Configurable workflow and approval rules.
+- Central notification and audit services.
+- A permission-aware AI retrieval layer.
+- Clear separation between demo data and any future production data.
+- Integration interfaces for existing accounting, ERP, document systems and plant monitoring.
+- Backup, recovery and monitoring from the beginning.
+
+The implementation stack should be selected according to the team's existing standards, integration needs and deployment requirements.
+
+## Core data entities
+
+Customer, Contact, Site, Lead, Enquiry, TechnicalParameter, Attachment, FeasibilityReview, Quotation, PurchaseOrder, Contract, Project, Milestone, Task, Risk, Document, DocumentRevision, BOM, Supplier, RFQ, SupplierQuotation, InventoryItem, MaterialBatch, StockMovement, WorkOrder, Operation, Inspection, NCR, Shipment, CommissioningRecord, Equipment, Warranty, ServiceTicket, AMC, SparePart, InvoiceReference, Approval, Notification and AuditEvent.
+
+## Integration priorities
+
+1. Email and calendar.
+2. Document storage.
+3. Existing ERP/accounting system.
+4. Inventory or manufacturing systems if already in use.
+5. Customer portal.
+6. Authorized plant data sources.
+7. Communication channels.
+
+Do not assume every integration is available or required. Confirm the existing environment before designing production data flows.
+
+---
+
+# 30. SUCCESS CRITERIA FOR THE DEMO
+
+The demo is ready when:
+
+- The UI consistently uses Unitop's industrial terminology.
+- CRP, ETP and ZLD-related enquiries have distinct technical fields.
+- An enquiry can progress into a feasibility review and quotation.
+- A project has connected engineering, procurement, manufacturing and quality records.
+- Project risks are calculated from actual demo data and configured dependencies.
+- At least one automation creates a task and sends a visible notification.
+- AI extracts information from a sample document and shows uncertainty where appropriate.
+- AI responses cite or link to their supporting demo records.
+- A project risk can be traced to its source records.
+- Approval requirements cannot be bypassed by ordinary users.
+- The equipment passport links delivery, warranty and service.
+- Search, filters, forms, tables and navigation work correctly.
+- All synthetic records are clearly labelled as demo data.
+- No unsupported live integrations or predictive capabilities are implied.
+
+---
+
+# 31. FINAL PRODUCT POSITIONING
+
+## Unitop Project Intelligence
+
+**From technical enquiry to engineered equipment delivery and long-term plant service.**
+
+The platform connects the commercial, technical and operational sides of Unitop's business into one structured workflow.
+
+Its key differentiators are:
+
+1. **Product-aware technical intelligence** built around CRP, ETP, ZLD, MEE, MVRE, ATFD, crystallizers and stripping columns.
+2. **Project dependency visibility** linking engineering approvals, procurement, manufacturing and dispatch.
+3. **Equipment-level traceability** connecting material records, work orders, inspections, certificates and installed equipment.
+4. **AI-assisted operational decisions** with evidence from authorized records.
+5. **Workflow automation** that assigns actions, enforces prerequisites and escalates exceptions.
+6. **Lifecycle continuity** from the original enquiry through installation, warranty and service.
+
+### Closing message for the presentation
+
+“We have designed this concept around the nature of Unitop's engineering and project business. The idea is to connect technical requirements, project execution, procurement, manufacturing, quality and service so that every team has the information it needs, management can see risks earlier, and routine coordination becomes more structured. This demo uses illustrative records, and the next step would be to map the workflows against your existing systems and actual operating practices.”
+
+---
+
+# REFERENCE MATERIAL
+
+Official company website: https://unitopaquacare.com/
+
+Product portfolio: https://unitopaquacare.com/product/
+
+CRP enquiry: https://unitopaquacare.com/crp-enquiry/
+
+ETP enquiry: https://unitopaquacare.com/etp-enquiry/
+
+ZLD enquiry: https://unitopaquacare.com/zld-enquiry/
+
+Manufacturing and resources: https://unitopaquacare.com/resource/
+
+Organisation: https://unitopaquacare.com/organisation/
+
+Vendor registration: https://unitopaquacare.com/vendor-registration/
+
+**Important:** All proposed modules, AI capabilities, automation rules and sample workflows in this document are a design blueprint for a personalized demonstration. They must be validated against Unitop's actual internal processes before being treated as production requirements.
