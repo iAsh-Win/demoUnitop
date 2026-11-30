@@ -101,7 +101,7 @@ export const PRODUCT_KEYS = Object.keys(PRODUCTS) as ProductKey[];
 
 export const SAMPLE_REPORT = `ASTRA ENVIRO LABS (FICTIONAL DEMO LABORATORY)
 Water Analysis Report            Report No: AEL/DEMO/2611
-Client: Meridian / Demo Client   Sample ID: SMP-RO-REJ-04
+Client: Northwind Pharma (demo)  Sample ID: SMP-RO-REJ-04
 Sampling Date: 2026-11-18        Reported: 2026-11-24
 Sample: RO reject, combined header
 ------------------------------------------------------------

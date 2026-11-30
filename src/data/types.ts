@@ -195,7 +195,7 @@ export interface AlertMeta { key: string; acknowledged?: { by: string; at: strin
 
 export type TriggerKey =
   | 'po_overdue' | 'drawing_sla' | 'cert_pending' | 'material_shortage' | 'dispatch_slip' | 'quote_expiry' | 'lead_followup'
-  | 'ncr_overdue' | 'ticket_escalate' | 'warranty_expiry' | 'amc_renewal' | 'enquiry_incomplete' | 'low_spare' | 'maintenance_due'
+  | 'ncr_overdue' | 'ticket_escalate' | 'warranty_expiry' | 'amc_renewal' | 'enquiry_incomplete' | 'low_spare' | 'maintenance_due' | 'receivable' | 'cost_variance'
   | 'event_enquiry' | 'event_won' | 'event_inspection_fail' | 'event_dispatch' | 'event_commission' | 'event_feasibility';
 
 export interface Rule {
