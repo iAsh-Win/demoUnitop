@@ -2,7 +2,7 @@ import { Component, useEffect, useMemo, useRef, useState, type ReactNode } from 
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import {
   LayoutDashboard, Radar, Sparkles, BellRing, Users2, FlaskConical, FileSignature, ScrollText, Globe2, FolderKanban, DraftingCompass, Truck, Boxes, Factory, BadgeCheck, PackageCheck, HardHat,
-  Cpu, Headset, Cog, Activity as Pulse, IndianRupee, BarChart3, Workflow, BookOpen, ShieldCheck, Database, History, Search, Bell, Plus, Menu, ChevronDown, Moon, Sun, LogOut, Presentation, X, ArrowLeft, ArrowRight, Handshake, PanelLeftClose, PanelLeftOpen, RotateCcw,
+  Cpu, Headset, Cog, Activity as Pulse, IndianRupee, BarChart3, Workflow, BookOpen, ShieldCheck, Database, History, Search, Bell, Plus, Menu, ChevronDown, Moon, Sun, LogOut, Presentation, X, ArrowLeft, ArrowRight, Handshake, PanelLeftClose, PanelLeftOpen, RotateCcw, ChevronRight, ChevronsUpDown,
 } from 'lucide-react';
 import { useStore, useDb, useUser, switchUser, ROLE_NAMES, askConfirm, resetDemo, can } from '../store/store';
 import * as A from '../store/actions';
@@ -12,6 +12,7 @@ import { addDays, fmtDate, fmtStamp, TODAY } from '../engine/core';
 import { Btn, Empty, FormModal, Modal, Badge, type FieldDef } from '../ui/kit';
 import { ticketFields } from '../pages/service';
 import { productOptions } from '../pages/crm';
+import { Solar } from '../ui/solar';
 import logo from '../assets/logo.png';
 import mark from '../assets/mark.png';
 
@@ -24,6 +25,15 @@ export const NAV: [string, Item[]][] = [
   ['Business Intelligence', [['/finance', 'Finance & Costing', IndianRupee], ['/reports', 'Reports & Analytics', BarChart3], ['/automation', 'Automation Center', Workflow], ['/knowledge', 'AI Knowledge Assistant', BookOpen]]],
   ['Administration', [['/users', 'Users & Permissions', ShieldCheck], ['/master-data', 'Master Data', Database], ['/audit', 'Audit & Settings', History]]],
 ];
+
+/* Sidebar icon (Solar duotone) for each route — presentation only. */
+const NAV_SOLAR: Record<string, string> = {
+  '/': 'overview', '/control-tower': 'tower', '/copilot': 'copilot', '/alerts': 'alerts', '/crm': 'crm', '/enquiries': 'enquiries', '/proposals': 'proposals',
+  '/orders': 'orders', '/customer-portal': 'customer', '/projects': 'projects', '/documents': 'documents', '/procurement': 'procurement', '/supplier-portal': 'supplier',
+  '/inventory': 'inventory', '/manufacturing': 'manufacturing', '/quality': 'quality', '/dispatch': 'dispatch', '/commissioning': 'commissioning', '/equipment': 'equipment',
+  '/service': 'service', '/spares': 'spares', '/monitoring': 'monitoring', '/finance': 'finance', '/reports': 'reports', '/automation': 'automation', '/knowledge': 'knowledge',
+  '/users': 'users', '/master-data': 'master', '/audit': 'audit',
+};
 
 export const TOUR: { title: string; to: string; user: string; show: string }[] = [
   { title: 'Executive Overview', to: '/', user: 'USR-01', show: 'Portfolio health and the Management Exception Feed. Click any KPI to open its records; open the HIGH pump exception and its recommended actions.' },
@@ -106,7 +116,7 @@ function QuickCreate() {
 function UserMenu() {
   const db = useDb(); const user = useUser(); const nav = useNavigate();
   return (
-    <Menu_ className="user" label={<><span className="avatar">{initials(user.name)}</span><span className="who"><b>{user.name}</b><small>{ROLE_NAMES[user.role]}</small></span><ChevronDown size={14} /></>}>{(close) => <>
+    <Menu_ className="user" label={<><span className="avatar">{initials(user.name)}</span><span className="who"><b>{user.name}</b><small>{ROLE_NAMES[user.role]}</small></span><ChevronsUpDown size={14} /></>}>{(close) => <>
       <h5>Switch demo persona</h5>
       <div className="persona-scroll">{db.users.filter((u) => u.active).map((u) => <button key={u.id} className={u.id === user.id ? 'on' : ''} onClick={() => { close(); switchUser(u.id); nav(u.role === 'customer' ? '/customer-portal' : u.role === 'supplier' ? '/supplier-portal' : '/'); }}><span className="avatar sm">{initials(u.name)}</span><span><b>{u.name}</b><small>{ROLE_NAMES[u.role]}</small></span></button>)}</div>
       <hr />
@@ -143,31 +153,30 @@ export function Shell({ children }: { children: ReactNode }) {
   return (
     <div className={`app ${collapsed ? 'collapsed' : ''} ${mobile ? 'nav-open' : ''} ${tour !== null ? 'touring' : ''}`}>
       <aside className="sidebar">
-        <div className="brand"><Link to={external ? home : '/'} title="Unitop Project Intelligence"><span className="logo-full"><img src={logo} alt="Unitop Aquacare" /></span><img className="logo-mark" src={mark} alt="Unitop" /></Link><small>Project Intelligence</small></div>
-        <nav aria-label="Modules">{sections.map(([name, items]) => <div key={name}><h6>{name}</h6>{items.map(([to, label, Icon]) => <NavLink key={to} to={to} end={to === '/'} title={label}><Icon size={17} /><span>{label}</span>{!external && !!counts[to] && <em>{counts[to]}</em>}</NavLink>)}</div>)}</nav>
-        <button className="collapse" onClick={() => useStore.setState({ collapsed: !collapsed })}>{collapsed ? <PanelLeftOpen size={16} /> : <PanelLeftClose size={16} />}<span>Collapse</span></button>
+        <div className="side-top">
+          <Link className="ws" to={external ? home : '/'} title="Unitop Project Intelligence"><img className="ws-logo" src={logo} alt="Unitop Aquacare" /><img className="logo-mark" src={mark} alt="Unitop" /></Link>
+          <button className="side-toggle" onClick={() => useStore.setState({ collapsed: !collapsed })} aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'} title={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}>{collapsed ? <PanelLeftOpen size={16} /> : <PanelLeftClose size={16} />}</button>
+        </div>
+        {!external ? <button className="side-search" onClick={() => setPalette(true)} title="Search (Ctrl K)"><Search size={15} /><span>Search</span><kbd>Ctrl K</kbd></button> : <span className="portal-tag">Secure portal view</span>}
+        <nav aria-label="Modules">{sections.map(([name, items]) => <div key={name}><h6>{name}</h6>{items.map(([to, label]) => <NavLink key={to} to={to} end={to === '/'} title={label}><Solar name={NAV_SOLAR[to] ?? 'overview'} /><span>{label}</span>{!external && !!counts[to] && <em>{counts[to]}</em>}</NavLink>)}</div>)}</nav>
+        <div className="side-foot"><UserMenu /></div>
       </aside>
       <div className="scrim" onClick={() => setMobile(false)} />
       <div className="main">
         <header className="topbar">
           <button className="icon-btn burger" onClick={() => setMobile(true)} aria-label="Open navigation"><Menu size={20} /></button>
-          {!external ? <button className="global-search" onClick={() => setPalette(true)}><Search size={15} /><span>Search customers, projects, equipment, documents…</span><kbd>Ctrl K</kbd></button> : <span className="portal-tag">Secure portal view</span>}
+          <nav className="top-crumbs" aria-label="Location"><span>{section?.[0] ?? 'Unitop'}</span>{module && <><ChevronRight size={14} /><b>{module[1]}</b></>}</nav>
+          {!external && ctxProject && can('project.edit') !== undefined && db.projects.some((p) => p.id === ctxProject) && <span className="ctx-chip">Project <Link to={`/projects/${ctxProject}`}>{ctxProject}</Link><button aria-label="Clear project context" onClick={() => { setCtx(''); sessionStorage.removeItem('ctx'); }}><X size={12} /></button></span>}
           <span className="grow" />
+          <span className="demo-flag" title="Demo · illustrative synthetic data">Demo data · {fmtDate(TODAY)}</span>
           {!external && <button className="tour-start" onClick={() => (tour === null ? startTour() : useStore.setState({ tour: null }))}><Presentation size={15} /><span>{tour === null ? 'Guided demo' : 'End guide'}</span></button>}
           {!external && <QuickCreate />}
-          <button className="icon-btn" aria-label="Toggle light or dark theme" title="Toggle theme" onClick={() => useStore.setState({ theme: theme === 'light' ? 'dark' : 'light' })}>{theme === 'light' ? <Moon size={18} /> : <Sun size={18} />}</button>
-          {!external && <Menu_ className="notif" label={<><Bell size={18} aria-label="Notifications" />{unread > 0 && <i>{unread > 9 ? '9+' : unread}</i>}</>}>{(close) => <>
+          <button className="icon-btn" aria-label="Toggle light or dark theme" title="Toggle theme" onClick={() => useStore.setState({ theme: theme === 'light' ? 'dark' : 'light' })}>{theme === 'light' ? <Moon size={17} /> : <Sun size={17} />}</button>
+          {!external && <Menu_ className="notif" label={<><Bell size={17} aria-label="Notifications" />{unread > 0 && <i>{unread > 9 ? '9+' : unread}</i>}</>}>{(close) => <>
             <header><b>Notifications</b>{unread > 0 && <button className="link" onClick={() => A.markRead()}>Mark all read</button>}</header>
             <div className="notif-list">{!db.notifications.length && <Empty title="No notifications" />}{db.notifications.slice(0, 20).map((n) => <button key={n.id} className={n.read ? '' : 'unread'} onClick={() => { close(); A.markRead(n.id); nav(n.link); }}><i className={n.severity.toLowerCase()} /><span><b>{n.title}</b><small>{n.body}</small><em>{fmtStamp(n.at)}</em></span></button>)}</div>
             <Link to="/alerts?tab=Notifications" onClick={close} className="link">View all</Link></>}</Menu_>}
-          <UserMenu />
         </header>
-        <div className="subbar">
-          <span>{section?.[0] ?? 'Unitop'} <b>/ {module?.[1] ?? ''}</b></span>
-          {!external && ctxProject && can('project.edit') !== undefined && db.projects.some((p) => p.id === ctxProject) && <span className="ctx-chip">Project context <Link to={`/projects/${ctxProject}`}>{ctxProject}</Link><button aria-label="Clear project context" onClick={() => { setCtx(''); sessionStorage.removeItem('ctx'); }}><X size={12} /></button></span>}
-          <span className="grow" />
-          <span className="demo-flag">Demo · illustrative synthetic data · {fmtDate(TODAY)}</span>
-        </div>
         <main className="workspace" ref={main}><div className="route-bar" key={loc.pathname} /><Boundary key={loc.pathname + user.id}>{blocked ? null : children}</Boundary>
           <footer className="foot">Unitop Project Intelligence · conceptual prototype prepared by TechSentinals LLP for Unitop Aquacare Limited · customers, people, vendors, orders and equipment shown are fictional.</footer></main>
       </div>
